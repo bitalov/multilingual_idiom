@@ -1,0 +1,8 @@
+group: MultIdiom_reasoning_russian
+group_alias: Russian
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_reasoning_russian_sentence
+- MultIdiom_reasoning_russian_dialogue

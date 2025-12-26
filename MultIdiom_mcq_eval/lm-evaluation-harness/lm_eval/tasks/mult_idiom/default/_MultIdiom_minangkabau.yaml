@@ -1,0 +1,8 @@
+group: MultIdiom_minangkabau
+group_alias: Minangkabau
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_minangkabau_figurative
+- MultIdiom_minangkabau_literal

@@ -1,0 +1,8 @@
+group: MultIdiom_yoruba
+group_alias: Yoruba
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_yoruba_figurative
+- MultIdiom_yoruba_literal

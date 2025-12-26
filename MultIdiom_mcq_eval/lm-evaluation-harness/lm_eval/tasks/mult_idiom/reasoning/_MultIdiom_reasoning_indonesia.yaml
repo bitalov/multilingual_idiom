@@ -1,0 +1,8 @@
+group: MultIdiom_reasoning_indonesia
+group_alias: Indonesia
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_reasoning_indonesia_sentence
+- MultIdiom_reasoning_indonesia_dialogue

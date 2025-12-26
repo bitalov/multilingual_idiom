@@ -1,0 +1,27 @@
+group: MultIdiom
+group_alias: MultIdiom
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+metadata:
+  version: 0.0
+  description: MultIdiom - Memorization and Reasoning
+task:
+- MultIdiom_arabic_egypt
+- MultIdiom_arabic_morocco
+- MultIdiom_arabic_syrian
+- MultIdiom_arabic_uae
+- MultIdiom_chinese
+- MultIdiom_indonesia
+- MultIdiom_iranian
+- MultIdiom_japanese
+- MultIdiom_javanese
+- MultIdiom_kannada
+- MultIdiom_kazakh
+- MultIdiom_minangkabau
+- MultIdiom_russian
+- MultIdiom_sundanese
+- MultIdiom_tamil
+- MultIdiom_telugu
+- MultIdiom_vietnam
+- MultIdiom_yoruba

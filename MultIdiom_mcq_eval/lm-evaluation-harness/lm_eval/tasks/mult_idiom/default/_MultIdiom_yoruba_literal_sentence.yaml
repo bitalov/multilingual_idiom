@@ -1,0 +1,4 @@
+task: MultIdiom_yoruba_literal_sentence
+task_alias: Sentence
+include: _literal_sentence_template_yaml
+dataset_name: Yoruba

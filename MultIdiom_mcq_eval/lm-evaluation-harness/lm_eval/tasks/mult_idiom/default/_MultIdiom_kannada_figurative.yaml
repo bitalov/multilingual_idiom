@@ -1,0 +1,8 @@
+group: MultIdiom_kannada_figurative
+group_alias: Figurative
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_kannada_figurative_sentence
+- MultIdiom_kannada_figurative_dialogue

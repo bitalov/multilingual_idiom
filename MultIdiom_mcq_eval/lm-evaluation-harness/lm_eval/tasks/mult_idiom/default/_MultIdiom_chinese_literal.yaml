@@ -1,0 +1,8 @@
+group: MultIdiom_chinese_literal
+group_alias: Literal
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_chinese_literal_sentence
+- MultIdiom_chinese_literal_dialogue

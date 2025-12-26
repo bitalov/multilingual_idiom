@@ -1,0 +1,4 @@
+task: MultIdiom_memorization_vietnam
+task_alias: Vietnam
+include: _figurative_template_yaml
+dataset_name: Vietnam

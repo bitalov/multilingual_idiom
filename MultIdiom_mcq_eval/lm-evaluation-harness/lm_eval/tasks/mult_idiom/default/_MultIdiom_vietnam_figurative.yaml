@@ -1,0 +1,8 @@
+group: MultIdiom_vietnam_figurative
+group_alias: Figurative
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_vietnam_figurative_sentence
+- MultIdiom_vietnam_figurative_dialogue

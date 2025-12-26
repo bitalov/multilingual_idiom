@@ -1,0 +1,4 @@
+task: MultIdiom_bias_iranian
+task_alias: Iranian
+include: _iso_template_yaml
+dataset_name: Iranian

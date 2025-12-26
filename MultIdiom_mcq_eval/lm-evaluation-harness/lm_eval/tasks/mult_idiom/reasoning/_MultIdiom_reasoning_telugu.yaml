@@ -1,0 +1,8 @@
+group: MultIdiom_reasoning_telugu
+group_alias: Telugu
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_reasoning_telugu_sentence
+- MultIdiom_reasoning_telugu_dialogue

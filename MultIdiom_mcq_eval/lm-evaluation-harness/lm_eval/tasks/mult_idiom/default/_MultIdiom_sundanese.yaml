@@ -1,0 +1,8 @@
+group: MultIdiom_sundanese
+group_alias: Sundanese
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_sundanese_figurative
+- MultIdiom_sundanese_literal

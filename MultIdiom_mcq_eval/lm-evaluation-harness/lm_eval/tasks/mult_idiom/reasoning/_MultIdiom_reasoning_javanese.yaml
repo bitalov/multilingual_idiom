@@ -1,0 +1,8 @@
+group: MultIdiom_reasoning_javanese
+group_alias: Javanese
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_reasoning_javanese_sentence
+- MultIdiom_reasoning_javanese_dialogue

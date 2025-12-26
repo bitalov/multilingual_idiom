@@ -1,0 +1,4 @@
+task: MultIdiom_memorization_kannada
+task_alias: Kannada
+include: _figurative_template_yaml
+dataset_name: Kannada

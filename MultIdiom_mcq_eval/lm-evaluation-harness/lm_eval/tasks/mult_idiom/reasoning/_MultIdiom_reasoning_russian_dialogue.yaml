@@ -1,0 +1,4 @@
+task: MultIdiom_reasoning_russian_dialogue
+task_alias: Multidiom_reasoning_russian Dialogue
+include: _figurative_dialogue_template_yaml
+dataset_name: Russian

@@ -1,0 +1,27 @@
+group: MultIdiom_reasoning
+group_alias: MultIdiom (Reasoning)
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+metadata:
+  version: 0.0
+  description: MultIdiom - Reasoning Only (with meaning hint)
+task:
+- MultIdiom_reasoning_arabic_egypt
+- MultIdiom_reasoning_arabic_morocco
+- MultIdiom_reasoning_arabic_syrian
+- MultIdiom_reasoning_arabic_uae
+- MultIdiom_reasoning_chinese
+- MultIdiom_reasoning_indonesia
+- MultIdiom_reasoning_iranian
+- MultIdiom_reasoning_japanese
+- MultIdiom_reasoning_javanese
+- MultIdiom_reasoning_kannada
+- MultIdiom_reasoning_kazakh
+- MultIdiom_reasoning_minangkabau
+- MultIdiom_reasoning_russian
+- MultIdiom_reasoning_sundanese
+- MultIdiom_reasoning_tamil
+- MultIdiom_reasoning_telugu
+- MultIdiom_reasoning_vietnam
+- MultIdiom_reasoning_yoruba

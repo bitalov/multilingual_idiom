@@ -1,0 +1,8 @@
+group: MultIdiom_telugu_literal
+group_alias: Literal
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_telugu_literal_sentence
+- MultIdiom_telugu_literal_dialogue

@@ -1,0 +1,4 @@
+task: MultIdiom_bias_russian
+task_alias: Russian
+include: _iso_template_yaml
+dataset_name: Russian

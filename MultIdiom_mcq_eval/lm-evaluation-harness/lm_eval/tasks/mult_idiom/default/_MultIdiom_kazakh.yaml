@@ -1,0 +1,8 @@
+group: MultIdiom_kazakh
+group_alias: Kazakh
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_kazakh_figurative
+- MultIdiom_kazakh_literal

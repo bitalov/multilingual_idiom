@@ -1,0 +1,27 @@
+group: MultIdiom_memorization
+group_alias: MultIdiom (Memorization)
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+metadata:
+  version: 0.0
+  description: MultIdiom - Memorization Only (no context)
+task:
+- MultIdiom_memorization_arabic_egypt
+- MultIdiom_memorization_arabic_morocco
+- MultIdiom_memorization_arabic_syrian
+- MultIdiom_memorization_arabic_uae
+- MultIdiom_memorization_chinese
+- MultIdiom_memorization_indonesia
+- MultIdiom_memorization_iranian
+- MultIdiom_memorization_japanese
+- MultIdiom_memorization_javanese
+- MultIdiom_memorization_kannada
+- MultIdiom_memorization_kazakh
+- MultIdiom_memorization_minangkabau
+- MultIdiom_memorization_russian
+- MultIdiom_memorization_sundanese
+- MultIdiom_memorization_tamil
+- MultIdiom_memorization_telugu
+- MultIdiom_memorization_vietnam
+- MultIdiom_memorization_yoruba

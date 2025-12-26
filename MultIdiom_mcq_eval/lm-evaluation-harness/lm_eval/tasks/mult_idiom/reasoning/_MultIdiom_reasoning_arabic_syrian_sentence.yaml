@@ -1,0 +1,4 @@
+task: MultIdiom_reasoning_arabic_syrian_sentence
+task_alias: Multidiom_reasoning_arabic_syrian Sentence
+include: _figurative_sentence_template_yaml
+dataset_name: Arabic_Syrian

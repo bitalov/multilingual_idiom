@@ -1,0 +1,4 @@
+task: MultIdiom_arabic_syrian_literal_dialogue
+task_alias: Dialogue
+include: _literal_dialogue_template_yaml
+dataset_name: Arabic_Syrian

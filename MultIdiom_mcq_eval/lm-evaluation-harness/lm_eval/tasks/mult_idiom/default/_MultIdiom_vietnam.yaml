@@ -1,0 +1,8 @@
+group: MultIdiom_vietnam
+group_alias: Vietnam
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_vietnam_figurative
+# - MultIdiom_vietnam_literal  # Excluded due to not having literal examples.

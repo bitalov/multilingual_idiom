@@ -1,0 +1,8 @@
+group: MultIdiom_arabic_egypt
+group_alias: Arabic_Egypt
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_arabic_egypt_figurative
+- MultIdiom_arabic_egypt_literal

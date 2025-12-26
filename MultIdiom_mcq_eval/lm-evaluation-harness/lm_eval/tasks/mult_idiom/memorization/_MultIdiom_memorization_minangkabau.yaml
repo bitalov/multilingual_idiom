@@ -1,0 +1,4 @@
+task: MultIdiom_memorization_minangkabau
+task_alias: Minangkabau
+include: _figurative_template_yaml
+dataset_name: Minangkabau

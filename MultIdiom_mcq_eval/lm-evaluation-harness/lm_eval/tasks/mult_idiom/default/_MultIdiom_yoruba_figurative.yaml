@@ -1,0 +1,8 @@
+group: MultIdiom_yoruba_figurative
+group_alias: Figurative
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_yoruba_figurative_sentence
+- MultIdiom_yoruba_figurative_dialogue

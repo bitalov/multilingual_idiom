@@ -1,0 +1,8 @@
+group: MultIdiom_reasoning_kannada
+group_alias: Kannada
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_reasoning_kannada_sentence
+- MultIdiom_reasoning_kannada_dialogue

@@ -1,0 +1,4 @@
+task: MultIdiom_reasoning_vietnam_dialogue
+task_alias: Multidiom_reasoning_vietnam Dialogue
+include: _figurative_dialogue_template_yaml
+dataset_name: Vietnam

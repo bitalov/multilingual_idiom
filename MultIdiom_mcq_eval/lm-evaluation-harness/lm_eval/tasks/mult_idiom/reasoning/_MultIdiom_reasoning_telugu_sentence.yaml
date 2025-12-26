@@ -1,0 +1,4 @@
+task: MultIdiom_reasoning_telugu_sentence
+task_alias: Multidiom_reasoning_telugu Sentence
+include: _figurative_sentence_template_yaml
+dataset_name: Telugu

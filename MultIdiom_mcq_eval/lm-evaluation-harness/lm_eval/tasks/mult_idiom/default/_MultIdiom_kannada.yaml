@@ -1,0 +1,8 @@
+group: MultIdiom_kannada
+group_alias: Kannada
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_kannada_figurative
+- MultIdiom_kannada_literal

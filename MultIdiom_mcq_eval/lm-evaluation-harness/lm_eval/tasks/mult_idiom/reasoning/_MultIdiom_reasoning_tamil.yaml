@@ -1,0 +1,8 @@
+group: MultIdiom_reasoning_tamil
+group_alias: Tamil
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_reasoning_tamil_sentence
+- MultIdiom_reasoning_tamil_dialogue

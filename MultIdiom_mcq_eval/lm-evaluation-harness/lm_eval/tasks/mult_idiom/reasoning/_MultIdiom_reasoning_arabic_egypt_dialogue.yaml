@@ -1,0 +1,4 @@
+task: MultIdiom_reasoning_arabic_egypt_dialogue
+task_alias: Multidiom_reasoning_arabic_egypt Dialogue
+include: _figurative_dialogue_template_yaml
+dataset_name: Arabic_Egypt

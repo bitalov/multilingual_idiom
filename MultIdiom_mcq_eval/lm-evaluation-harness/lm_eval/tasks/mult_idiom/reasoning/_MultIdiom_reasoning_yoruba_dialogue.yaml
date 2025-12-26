@@ -1,0 +1,4 @@
+task: MultIdiom_reasoning_yoruba_dialogue
+task_alias: Multidiom_reasoning_yoruba Dialogue
+include: _figurative_dialogue_template_yaml
+dataset_name: Yoruba

@@ -1,0 +1,4 @@
+task: MultIdiom_reasoning_sundanese_sentence
+task_alias: Multidiom_reasoning_sundanese Sentence
+include: _figurative_sentence_template_yaml
+dataset_name: Sundanese

@@ -1,0 +1,8 @@
+group: MultIdiom_reasoning_yoruba
+group_alias: Yoruba
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_reasoning_yoruba_sentence
+- MultIdiom_reasoning_yoruba_dialogue

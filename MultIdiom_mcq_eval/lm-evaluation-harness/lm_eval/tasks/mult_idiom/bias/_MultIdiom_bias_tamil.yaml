@@ -1,0 +1,4 @@
+task: MultIdiom_bias_tamil
+task_alias: Tamil
+include: _iso_template_yaml
+dataset_name: Tamil

@@ -1,0 +1,4 @@
+task: MultIdiom_memorization_telugu
+task_alias: Telugu
+include: _figurative_template_yaml
+dataset_name: Telugu

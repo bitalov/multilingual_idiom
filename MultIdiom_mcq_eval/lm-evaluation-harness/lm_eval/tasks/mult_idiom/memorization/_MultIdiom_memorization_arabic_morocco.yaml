@@ -1,0 +1,4 @@
+task: MultIdiom_memorization_arabic_morocco
+task_alias: Arabic_Morocco
+include: _figurative_template_yaml
+dataset_name: Arabic_Morocco

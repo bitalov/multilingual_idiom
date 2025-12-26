@@ -1,0 +1,4 @@
+task: MultIdiom_arabic_morocco_figurative_dialogue
+task_alias: Dialogue
+include: _figurative_dialogue_template_yaml
+dataset_name: Arabic_Morocco

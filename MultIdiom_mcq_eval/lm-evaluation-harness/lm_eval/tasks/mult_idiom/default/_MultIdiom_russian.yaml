@@ -1,0 +1,8 @@
+group: MultIdiom_russian
+group_alias: Russian
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_russian_figurative
+- MultIdiom_russian_literal

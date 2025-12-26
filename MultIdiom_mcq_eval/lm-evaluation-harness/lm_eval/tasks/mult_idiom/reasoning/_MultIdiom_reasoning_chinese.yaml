@@ -1,0 +1,8 @@
+group: MultIdiom_reasoning_chinese
+group_alias: Chinese
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_reasoning_chinese_sentence
+- MultIdiom_reasoning_chinese_dialogue

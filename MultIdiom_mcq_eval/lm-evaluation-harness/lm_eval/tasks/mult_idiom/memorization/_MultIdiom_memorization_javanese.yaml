@@ -1,0 +1,4 @@
+task: MultIdiom_memorization_javanese
+task_alias: Javanese
+include: _figurative_template_yaml
+dataset_name: Javanese

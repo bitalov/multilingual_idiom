@@ -1,0 +1,4 @@
+task: MultIdiom_memorization_yoruba
+task_alias: Yoruba
+include: _figurative_template_yaml
+dataset_name: Yoruba

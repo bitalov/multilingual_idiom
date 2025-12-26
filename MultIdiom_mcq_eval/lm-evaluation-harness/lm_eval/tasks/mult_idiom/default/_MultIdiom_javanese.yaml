@@ -1,0 +1,8 @@
+group: MultIdiom_javanese
+group_alias: Javanese
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_javanese_figurative
+- MultIdiom_javanese_literal

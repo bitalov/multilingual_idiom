@@ -1,0 +1,8 @@
+group: MultIdiom_chinese
+group_alias: Chinese
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_chinese_figurative
+- MultIdiom_chinese_literal

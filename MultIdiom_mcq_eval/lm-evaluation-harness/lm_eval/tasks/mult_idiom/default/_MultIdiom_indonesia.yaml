@@ -1,0 +1,8 @@
+group: MultIdiom_indonesia
+group_alias: Indonesia
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_indonesia_figurative
+- MultIdiom_indonesia_literal

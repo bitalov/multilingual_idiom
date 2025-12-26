@@ -1,0 +1,8 @@
+group: MultIdiom_reasoning_japanese
+group_alias: Japanese
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_reasoning_japanese_sentence
+- MultIdiom_reasoning_japanese_dialogue

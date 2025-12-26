@@ -1,0 +1,8 @@
+group: MultIdiom_reasoning_arabic_uae
+group_alias: Arabic_UAE
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_reasoning_arabic_uae_sentence
+- MultIdiom_reasoning_arabic_uae_dialogue

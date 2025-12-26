@@ -1,0 +1,8 @@
+group: MultIdiom_telugu
+group_alias: Telugu
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_telugu_figurative
+- MultIdiom_telugu_literal

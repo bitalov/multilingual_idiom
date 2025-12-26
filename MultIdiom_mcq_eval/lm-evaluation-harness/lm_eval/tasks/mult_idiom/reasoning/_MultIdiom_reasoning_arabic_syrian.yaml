@@ -1,0 +1,8 @@
+group: MultIdiom_reasoning_arabic_syrian
+group_alias: Arabic_Syrian
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_reasoning_arabic_syrian_sentence
+- MultIdiom_reasoning_arabic_syrian_dialogue

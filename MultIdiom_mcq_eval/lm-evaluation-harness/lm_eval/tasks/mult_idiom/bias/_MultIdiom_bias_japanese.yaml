@@ -1,0 +1,4 @@
+task: MultIdiom_bias_japanese
+task_alias: Japanese
+include: _iso_template_yaml
+dataset_name: Japanese

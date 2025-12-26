@@ -1,0 +1,4 @@
+task: MultIdiom_bias_kannada
+task_alias: Kannada
+include: _iso_template_yaml
+dataset_name: Kannada

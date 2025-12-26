@@ -1,0 +1,4 @@
+task: MultIdiom_bias_yoruba
+task_alias: Yoruba
+include: _iso_template_yaml
+dataset_name: Yoruba

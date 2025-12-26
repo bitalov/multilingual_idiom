@@ -1,0 +1,4 @@
+task: MultIdiom_bias_sundanese
+task_alias: Sundanese
+include: _iso_template_yaml
+dataset_name: Sundanese

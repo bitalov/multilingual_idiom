@@ -1,0 +1,4 @@
+task: MultIdiom_memorization_iranian
+task_alias: Iranian
+include: _figurative_template_yaml
+dataset_name: Iranian

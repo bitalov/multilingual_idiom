@@ -1,0 +1,4 @@
+task: MultIdiom_memorization_russian
+task_alias: Russian
+include: _figurative_template_yaml
+dataset_name: Russian

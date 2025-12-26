@@ -1,0 +1,12 @@
+dataset_path: Almheiri/MultIdiom
+output_type: multiple_choice
+test_split: literal
+doc_to_text: !function utils_mcq.doc_to_text_default_dialogue
+doc_to_target: !function utils_mcq.doc_to_target
+doc_to_choice: !function utils_mcq.doc_to_choice_4way
+metric_list:
+  - metric: acc
+    aggregation: mean 
+    higher_is_better: true
+metadata:
+  version: 0.0

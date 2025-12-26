@@ -1,0 +1,4 @@
+task: MultIdiom_memorization_chinese
+task_alias: Chinese
+include: _figurative_template_yaml
+dataset_name: Chinese

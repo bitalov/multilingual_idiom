@@ -1,0 +1,4 @@
+task: MultIdiom_memorization_japanese
+task_alias: Japanese
+include: _figurative_template_yaml
+dataset_name: Japanese

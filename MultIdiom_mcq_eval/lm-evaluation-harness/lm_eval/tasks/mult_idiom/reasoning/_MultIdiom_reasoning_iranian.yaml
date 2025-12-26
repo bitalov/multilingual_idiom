@@ -1,0 +1,8 @@
+group: MultIdiom_reasoning_iranian
+group_alias: Iranian
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_reasoning_iranian_sentence
+- MultIdiom_reasoning_iranian_dialogue

@@ -1,0 +1,27 @@
+group: MultIdiom_bias
+group_alias: MultIdiom (Bias)
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+metadata:
+  version: 0.0
+  description: MultIdiom - Bias Detection (binary choice)
+task:
+- MultIdiom_bias_arabic_egypt
+- MultIdiom_bias_arabic_morocco
+- MultIdiom_bias_arabic_syrian
+- MultIdiom_bias_arabic_uae
+- MultIdiom_bias_chinese
+- MultIdiom_bias_indonesia
+- MultIdiom_bias_iranian
+- MultIdiom_bias_japanese
+- MultIdiom_bias_javanese
+- MultIdiom_bias_kannada
+- MultIdiom_bias_kazakh
+- MultIdiom_bias_minangkabau
+- MultIdiom_bias_russian
+- MultIdiom_bias_sundanese
+- MultIdiom_bias_tamil
+- MultIdiom_bias_telugu
+- MultIdiom_bias_yoruba
+#- MultIdiom_bias_vietnamese  # Excluded due to not having literal examples.

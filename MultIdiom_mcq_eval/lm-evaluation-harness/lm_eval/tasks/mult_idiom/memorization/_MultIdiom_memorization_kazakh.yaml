@@ -1,0 +1,4 @@
+task: MultIdiom_memorization_kazakh
+task_alias: Kazakh
+include: _figurative_template_yaml
+dataset_name: Kazakh

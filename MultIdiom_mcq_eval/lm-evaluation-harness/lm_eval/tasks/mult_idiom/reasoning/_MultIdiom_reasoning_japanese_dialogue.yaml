@@ -1,0 +1,4 @@
+task: MultIdiom_reasoning_japanese_dialogue
+task_alias: Multidiom_reasoning_japanese Dialogue
+include: _figurative_dialogue_template_yaml
+dataset_name: Japanese

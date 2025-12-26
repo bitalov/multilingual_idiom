@@ -1,0 +1,8 @@
+group: MultIdiom_telugu_figurative
+group_alias: Figurative
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_telugu_figurative_sentence
+- MultIdiom_telugu_figurative_dialogue

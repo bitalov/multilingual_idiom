@@ -1,0 +1,4 @@
+task: MultIdiom_memorization_sundanese
+task_alias: Sundanese
+include: _figurative_template_yaml
+dataset_name: Sundanese

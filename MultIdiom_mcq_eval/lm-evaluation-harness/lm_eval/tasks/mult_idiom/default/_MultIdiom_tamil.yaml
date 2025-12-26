@@ -1,0 +1,8 @@
+group: MultIdiom_tamil
+group_alias: Tamil
+aggregate_metric_list:
+  metric: acc
+  weight_by_size: true
+task:
+- MultIdiom_tamil_figurative
+- MultIdiom_tamil_literal

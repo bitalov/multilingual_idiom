@@ -1,0 +1,4 @@
+task: MultIdiom_minangkabau_figurative_sentence
+task_alias: Sentence
+include: _figurative_sentence_template_yaml
+dataset_name: Minangkabau

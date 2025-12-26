@@ -1,0 +1,4 @@
+task: MultIdiom_reasoning_javanese_sentence
+task_alias: Multidiom_reasoning_javanese Sentence
+include: _figurative_sentence_template_yaml
+dataset_name: Javanese
